@@ -8,7 +8,7 @@
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <objects>
-        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="HCCardView" customModule="HealthcareIP" customModuleProvider="target">
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="HCCardView" customModule="NVUIKit" customModuleProvider="target">
             <connections>
                 <outlet property="addressLinkButton" destination="Qvr-6f-z1q" id="s2H-VK-YPl"/>
                 <outlet property="beSeenLabel" destination="anY-Oz-xLx" id="UzR-f2-se6"/>
@@ -97,7 +97,7 @@
                             <color key="textColor" white="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                             <nil key="highlightedColor"/>
                         </label>
-                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Qvr-6f-z1q" customClass="HCLinkButton" customModule="HealthcareIP" customModuleProvider="target">
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Qvr-6f-z1q" customClass="HCLinkButton" customModule="NVUIKit" customModuleProvider="target">
                             <rect key="frame" x="40" y="263" width="46" height="30"/>
                             <state key="normal" title="Button">
                                 <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
@@ -109,7 +109,7 @@
                             <nil key="textColor"/>
                             <nil key="highlightedColor"/>
                         </label>
-                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Rpz-9F-ouC" customClass="HCButton" customModule="HealthcareIP" customModuleProvider="target">
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Rpz-9F-ouC" customClass="HCButton" customModule="NVUIKit" customModuleProvider="target">
                             <rect key="frame" x="20" y="364" width="374" height="30"/>
                             <state key="normal" title="Button"/>
                         </button>

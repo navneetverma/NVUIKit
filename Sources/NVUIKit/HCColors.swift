@@ -1,6 +1,6 @@
 //
 //  HCColors.swift
-//  HealthcareIP
+//  NVUIKit
 //
 //  Created by Navneet.verma on 2/14/22.
 //

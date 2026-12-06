@@ -1,8 +1,8 @@
 //
 //  LoadingIndicator.swift
-//  HealthcareIP
+//  NVUIKit
 //
-//  Created by Jigar.Patel on 3/16/22.
+//  Created by Navneet.Vermaon 3/16/22.
 //
 
 import UIKit

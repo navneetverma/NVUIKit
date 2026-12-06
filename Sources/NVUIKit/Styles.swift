@@ -1,8 +1,8 @@
 //
 //  Styles.swift
-//  HealthcareIP
+//  NVUIKit
 //
-//  Created by Jigar.Patel on 2/14/22.
+//  Created by Navneet.Vermaon 2/14/22.
 //
 
 import Foundation

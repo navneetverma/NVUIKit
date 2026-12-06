@@ -1,8 +1,8 @@
 //
 //  HCCardView.swift
-//  HealthcareIP
+//  NVUIKit
 //
-//  Created by Jigar.Patel on 3/3/22.
+//  Created by Navneet.Vermaon 3/3/22.
 //
 
 import UIKit

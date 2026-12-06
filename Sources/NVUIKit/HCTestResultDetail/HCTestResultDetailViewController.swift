@@ -1,8 +1,8 @@
 //
 //  HCTestResultDetailViewController.swift
-//  HealthcareIP
+//  NVUIKit
 //
-//  Created by Jigar.Patel on 4/5/22.
+//  Created by Navneet.Vermaon 4/5/22.
 //
 
 import UIKit
